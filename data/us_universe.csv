@@ -1,149 +1,139 @@
 ﻿종목코드,종목명,보유ETF수,보유ETF,최대비중
-NVDA,NVIDIA Corp,6,"글로벌AI인공지능,글로벌소비트렌드,글로벌휴머노이드로봇,나스닥100채권혼합50,미국S&P500,미국나스닥100",4.71
-TSLA,Tesla Inc,5,"글로벌AI인공지능,글로벌휴머노이드로봇,나스닥100채권혼합50,미국S&P500,미국나스닥100",9.45
-SPCX,Space Exploration Technologies Corp,5,"글로벌AI인공지능,글로벌우주테크&방산,나스닥100채권혼합50,미국S&P500,미국나스닥100",9.15
-META,Meta Platforms Inc,5,"글로벌AI인공지능,글로벌소비트렌드,나스닥100채권혼합50,미국S&P500,미국나스닥100",8.91
-AMZN,Amazon.com Inc,5,"글로벌AI인공지능,글로벌소비트렌드,나스닥100채권혼합50,미국S&P500,미국나스닥100",6.09
-MSFT,Microsoft Corp,5,"글로벌AI인공지능,글로벌소비트렌드,나스닥100채권혼합50,미국S&P500,미국나스닥100",5.16
-ANT,Anthropic PBC,5,"글로벌AI인공지능,글로벌휴머노이드로봇,나스닥100채권혼합50,미국S&P500,미국나스닥100",4.72
-LLY,Eli Lilly & Co,4,"글로벌바이오,나스닥100채권혼합50,미국S&P500,미국나스닥100",11.86
-IBM,International Business Machines Corp,4,"글로벌AI인공지능,나스닥100채권혼합50,미국S&P500,미국나스닥100",6.9
-AAPL,Apple Inc,4,"글로벌소비트렌드,나스닥100채권혼합50,미국S&P500,미국나스닥100",6.4
-BE,Bloom Energy Corp,4,"글로벌AI인공지능,나스닥100채권혼합50,미국S&P500,미국나스닥100",6.02
-GOOGL,Alphabet Inc,4,"글로벌소비트렌드,나스닥100채권혼합50,미국S&P500,미국나스닥100",5.8
-PANW,Palo Alto Networks Inc,4,"글로벌AI인공지능,나스닥100채권혼합50,미국S&P500,미국나스닥100",4.32
-AVGO,Broadcom Inc,4,"글로벌AI인공지능,나스닥100채권혼합50,미국S&P500,미국나스닥100",4.11
-PLTR,Palantir Technologies Inc,4,"글로벌우주테크&방산,나스닥100채권혼합50,미국S&P500,미국나스닥100",3.54
-AMD,Advanced Micro Devices Inc,4,"글로벌AI인공지능,나스닥100채권혼합50,미국S&P500,미국나스닥100",3.33
-CRWD,Crowdstrike Holdings Inc,4,"글로벌AI인공지능,나스닥100채권혼합50,미국S&P500,미국나스닥100",2.9
+ANT,Anthropic PBC,6,"글로벌AI인공지능,글로벌소비트렌드,글로벌휴머노이드로봇,나스닥100채권혼합50,미국S&P500,미국나스닥100",4.82
+NVDA,NVIDIA Corp,6,"글로벌AI인공지능,글로벌소비트렌드,글로벌휴머노이드로봇,나스닥100채권혼합50,미국S&P500,미국나스닥100",4.62
+SPCX,Space Exploration Technologies Corp,5,"글로벌AI인공지능,글로벌우주테크&방산,나스닥100채권혼합50,미국S&P500,미국나스닥100",9.22
+TSLA,Tesla Inc,5,"글로벌AI인공지능,글로벌휴머노이드로봇,나스닥100채권혼합50,미국S&P500,미국나스닥100",9.19
+META,Meta Platforms Inc,5,"글로벌AI인공지능,글로벌소비트렌드,나스닥100채권혼합50,미국S&P500,미국나스닥100",9.01
+AMZN,Amazon.com Inc,5,"글로벌AI인공지능,글로벌소비트렌드,나스닥100채권혼합50,미국S&P500,미국나스닥100",6.12
+MSFT,Microsoft Corp,5,"글로벌AI인공지능,글로벌소비트렌드,나스닥100채권혼합50,미국S&P500,미국나스닥100",5.23
+LLY,Eli Lilly & Co,4,"글로벌바이오,나스닥100채권혼합50,미국S&P500,미국나스닥100",12.66
+IBM,International Business Machines Corp,4,"글로벌AI인공지능,나스닥100채권혼합50,미국S&P500,미국나스닥100",7.01
+AAPL,Apple Inc,4,"글로벌소비트렌드,나스닥100채권혼합50,미국S&P500,미국나스닥100",6.38
+BE,Bloom Energy Corp,4,"글로벌AI인공지능,나스닥100채권혼합50,미국S&P500,미국나스닥100",5.85
+GOOGL,Alphabet Inc,4,"글로벌소비트렌드,나스닥100채권혼합50,미국S&P500,미국나스닥100",5.84
+PANW,Palo Alto Networks Inc,4,"글로벌AI인공지능,나스닥100채권혼합50,미국S&P500,미국나스닥100",4.33
+AVGO,Broadcom Inc,4,"글로벌AI인공지능,나스닥100채권혼합50,미국S&P500,미국나스닥100",4.08
+PLTR,Palantir Technologies Inc,4,"글로벌우주테크&방산,나스닥100채권혼합50,미국S&P500,미국나스닥100",3.57
+AMD,Advanced Micro Devices Inc,4,"글로벌AI인공지능,나스닥100채권혼합50,미국S&P500,미국나스닥100",3.28
+CRWD,Crowdstrike Holdings Inc,4,"글로벌AI인공지능,나스닥100채권혼합50,미국S&P500,미국나스닥100",2.93
 SNDK,Sandisk Corp,4,"글로벌AI인공지능,나스닥100채권혼합50,미국S&P500,미국나스닥100",1.74
-ANET,Arista Networks Inc,4,"글로벌AI인공지능,나스닥100채권혼합50,미국S&P500,미국나스닥100",1.69
+ANET,Arista Networks Inc,4,"글로벌AI인공지능,나스닥100채권혼합50,미국S&P500,미국나스닥100",1.71
 NET,Cloudflare Inc,4,"글로벌AI인공지능,나스닥100채권혼합50,미국S&P500,미국나스닥100",1.4
-AGLT,Agility Robotics Inc,3,"글로벌휴머노이드로봇,나스닥100채권혼합50,미국나스닥100",3.45
-AMGN,Amgen Inc,3,"글로벌바이오,나스닥100채권혼합50,미국S&P500",3.1
-TER,Teradyne Inc,3,"글로벌AI인공지능,글로벌휴머노이드로봇,미국나스닥100",2.94
-MU,Micron Technology Inc,3,"나스닥100채권혼합50,미국S&P500,미국나스닥100",2.87
-QNT,Quantinuum Inc,3,"글로벌AI인공지능,나스닥100채권혼합50,미국나스닥100",2.45
-OKTA,Okta Inc,3,"글로벌AI인공지능,나스닥100채권혼합50,미국나스닥100",2.4
-STX,Seagate Technology Holdings PLC,3,"글로벌AI인공지능,나스닥100채권혼합50,미국나스닥100",2.16
-QCOM,QUALCOMM Inc,3,"글로벌AI인공지능,나스닥100채권혼합50,미국나스닥100",2.05
-CSCO,Cisco Systems Inc,3,"나스닥100채권혼합50,미국S&P500,미국나스닥100",1.95
-INTC,Intel Corp,3,"글로벌AI인공지능,나스닥100채권혼합50,미국나스닥100",1.93
-LITE,Lumentum Holdings Inc,3,"글로벌AI인공지능,나스닥100채권혼합50,미국나스닥100",1.82
-WDC,Western Digital Corp,3,"글로벌AI인공지능,나스닥100채권혼합50,미국나스닥100",1.56
+AGLT,Agility Robotics Inc,3,"글로벌휴머노이드로봇,나스닥100채권혼합50,미국나스닥100",4.13
+AMGN,Amgen Inc,3,"글로벌바이오,나스닥100채권혼합50,미국S&P500",3.01
+MU,Micron Technology Inc,3,"나스닥100채권혼합50,미국S&P500,미국나스닥100",2.82
+TER,Teradyne Inc,3,"글로벌AI인공지능,글로벌휴머노이드로봇,미국나스닥100",2.78
+QNT,Quantinuum Inc,3,"글로벌AI인공지능,나스닥100채권혼합50,미국나스닥100",2.51
+OKTA,Okta Inc,3,"글로벌AI인공지능,나스닥100채권혼합50,미국나스닥100",2.39
+STX,Seagate Technology Holdings PLC,3,"글로벌AI인공지능,나스닥100채권혼합50,미국나스닥100",2.14
+QCOM,QUALCOMM Inc,3,"글로벌AI인공지능,나스닥100채권혼합50,미국나스닥100",2.06
+CSCO,Cisco Systems Inc,3,"나스닥100채권혼합50,미국S&P500,미국나스닥100",1.98
+INTC,Intel Corp,3,"글로벌AI인공지능,나스닥100채권혼합50,미국나스닥100",1.9
+LITE,Lumentum Holdings Inc,3,"글로벌AI인공지능,나스닥100채권혼합50,미국나스닥100",1.78
+WDC,Western Digital Corp,3,"글로벌AI인공지능,나스닥100채권혼합50,미국나스닥100",1.55
 IONQ,IonQ Inc,3,"글로벌AI인공지능,나스닥100채권혼합50,미국나스닥100",1.34
-TXN,Texas Instruments Inc,3,"나스닥100채권혼합50,미국S&P500,미국나스닥100",1.25
-RTX,RTX Corp,2,"글로벌우주테크&방산,미국S&P500",9.92
-LMT,Lockheed Martin Corp,2,"글로벌우주테크&방산,미국S&P500",6.71
-APP,AppLovin Corp,2,"글로벌소비트렌드,미국S&P500",5.32
-HSAI,Hesai Group,2,"글로벌휴머노이드로봇,차이나AI테크",4.77
-ABBV,AbbVie Inc,2,"글로벌바이오,미국S&P500",4.75
-TMO,Thermo Fisher Scientific Inc,2,"글로벌바이오,미국S&P500",3.76
-ABT,Abbott Laboratories,2,"글로벌바이오,미국S&P500",2.84
-MRK,Merck & Co Inc,2,"글로벌바이오,미국S&P500",2.25
-JNJ,Johnson & Johnson,2,"글로벌바이오,미국S&P500",1.84
-EBAY,eBay Inc,2,"글로벌AI인공지능,글로벌소비트렌드",1.1
-PYPL,PayPal Holdings Inc,2,"글로벌AI인공지능,미국나스닥100",0.96
-FROG,JFrog Ltd,2,"나스닥100채권혼합50,미국나스닥100",0.92
-GEV,GE Vernova Inc,2,"나스닥100채권혼합50,미국나스닥100",0.87
-MRVL,Marvell Technology Inc,2,"나스닥100채권혼합50,미국나스닥100",0.64
-GE,General Electric Co,1,글로벌우주테크&방산,10.39
-MRNA,Moderna Inc,1,글로벌바이오,6.31
-RVTY,Revvity Inc,1,글로벌바이오,5.02
-HWM,Howmet Aerospace Inc,1,글로벌우주테크&방산,4.88
-GMAB,Genmab A/S,1,글로벌바이오,4.15
-GD,General Dynamics Corp,1,글로벌우주테크&방산,4.1
-RELX,RELX PLC,1,글로벌바이오,3.9
-NOC,Northrop Grumman Corp,1,글로벌우주테크&방산,3.86
-ILMN,Illumina Inc,1,글로벌바이오,3.58
-BRK-B,Berkshire Hathaway Inc,1,미국S&P500,3.56
-BIIB,Biogen Inc,1,글로벌바이오,3.47
-WMT,Walmart Inc,1,글로벌소비트렌드,3.46
-REGN,Regeneron Pharmaceuticals Inc,1,글로벌바이오,3.41
-LYV,Live Nation Entertainment Inc,1,글로벌소비트렌드,3.4
-TDG,TransDigm Group Inc,1,글로벌우주테크&방산,3.25
-ROIV,Roivant Sciences Ltd,1,글로벌바이오,3.14
-GOOG,Alphabet Inc,1,글로벌AI인공지능,3.05
-EAT,Brinker International Inc,1,글로벌소비트렌드,3.0
-MOG-A,Moog Inc,1,글로벌우주테크&방산,2.89
-VTRS,Viatris Inc,1,글로벌바이오,2.82
-NTRA,Natera Inc,1,글로벌바이오,2.8
-TEM,Tempus AI Inc,1,글로벌바이오,2.79
-GILD,Gilead Sciences Inc,1,글로벌바이오,2.75
-IQV,IQVIA Holdings Inc,1,글로벌바이오,2.73
-TEVA,Teva Pharmaceutical Industries Ltd,1,글로벌바이오,2.7
-UTHR,United Therapeutics Corp,1,글로벌바이오,2.7
-RKLB,Rocket Lab Corp,1,글로벌우주테크&방산,2.62
+TXN,Texas Instruments Inc,3,"나스닥100채권혼합50,미국S&P500,미국나스닥100",1.24
+RTX,RTX Corp,2,"글로벌우주테크&방산,미국S&P500",10.08
+LMT,Lockheed Martin Corp,2,"글로벌우주테크&방산,미국S&P500",6.8
+APP,AppLovin Corp,2,"글로벌소비트렌드,미국S&P500",5.42
+HSAI,Hesai Group,2,"글로벌휴머노이드로봇,차이나AI테크",4.9
+ABBV,AbbVie Inc,2,"글로벌바이오,미국S&P500",4.59
+TMO,Thermo Fisher Scientific Inc,2,"글로벌바이오,미국S&P500",3.65
+ABT,Abbott Laboratories,2,"글로벌바이오,미국S&P500",2.78
+MRK,Merck & Co Inc,2,"글로벌바이오,미국S&P500",2.21
+JNJ,Johnson & Johnson,2,"글로벌바이오,미국S&P500",1.75
+PYPL,PayPal Holdings Inc,2,"글로벌AI인공지능,미국나스닥100",0.97
+FROG,JFrog Ltd,2,"나스닥100채권혼합50,미국나스닥100",0.91
+GEV,GE Vernova Inc,2,"나스닥100채권혼합50,미국나스닥100",0.86
+MRVL,Marvell Technology Inc,2,"나스닥100채권혼합50,미국나스닥100",0.62
+GE,General Electric Co,1,글로벌우주테크&방산,10.57
+MRNA,Moderna Inc,1,글로벌바이오,7.0
+HWM,Howmet Aerospace Inc,1,글로벌우주테크&방산,4.95
+RVTY,Revvity Inc,1,글로벌바이오,4.87
+TEM,Tempus AI Inc,1,글로벌바이오,4.69
+ILMN,Illumina Inc,1,글로벌바이오,4.47
+GD,General Dynamics Corp,1,글로벌우주테크&방산,4.15
+NOC,Northrop Grumman Corp,1,글로벌우주테크&방산,3.9
+RELX,RELX PLC,1,글로벌바이오,3.8
+BRK-B,Berkshire Hathaway Inc,1,미국S&P500,3.57
+WMT,Walmart Inc,1,글로벌소비트렌드,3.5
+LYV,Live Nation Entertainment Inc,1,글로벌소비트렌드,3.43
+BIIB,Biogen Inc,1,글로벌바이오,3.39
+TDG,TransDigm Group Inc,1,글로벌우주테크&방산,3.29
+REGN,Regeneron Pharmaceuticals Inc,1,글로벌바이오,3.2
+GOOG,Alphabet Inc,1,글로벌AI인공지능,3.09
+EAT,Brinker International Inc,1,글로벌소비트렌드,3.06
+ROIV,Roivant Sciences Ltd,1,글로벌바이오,3.05
+NTRA,Natera Inc,1,글로벌바이오,2.74
+IQV,IQVIA Holdings Inc,1,글로벌바이오,2.71
+GILD,Gilead Sciences Inc,1,글로벌바이오,2.67
+TEVA,Teva Pharmaceutical Industries Ltd,1,글로벌바이오,2.63
+RKLB,Rocket Lab Corp,1,글로벌우주테크&방산,2.59
+UTHR,United Therapeutics Corp,1,글로벌바이오,2.58
 RCL,Royal Caribbean Cruises Ltd,1,글로벌소비트렌드,2.39
-SNOW,Snowflake Inc,1,글로벌AI인공지능,2.22
-LHX,L3Harris Technologies Inc,1,글로벌우주테크&방산,2.19
-TDY,Teledyne Technologies Inc,1,글로벌우주테크&방산,2.08
-ACN,Accenture PLC,1,글로벌AI인공지능,1.99
-CCL,Carnival Corp Ltd,1,글로벌소비트렌드,1.99
-HONA,Honeywell Aerospace Inc,1,글로벌우주테크&방산,1.93
-TAK,Takeda Pharmaceutical Co Ltd,1,글로벌바이오,1.92
-DIS,Walt Disney Co/The,1,글로벌소비트렌드,1.88
-NVS,Novartis AG,1,글로벌바이오,1.81
-ALNY,Alnylam Pharmaceuticals Inc,1,글로벌바이오,1.73
-V,Visa Inc,1,미국S&P500,1.55
-AXON,Axon Enterprise Inc,1,글로벌우주테크&방산,1.51
-NOW,ServiceNow Inc,1,글로벌AI인공지능,1.47
-CMCSA,Comcast Corp,1,글로벌소비트렌드,1.45
-FWONK,Liberty Media Corp,1,글로벌소비트렌드,1.41
-GSK,GSK PLC,1,글로벌바이오,1.39
-KR,Kroger Co/The,1,글로벌소비트렌드,1.37
-TWST,Twist Bioscience Corp,1,글로벌바이오,1.36
-KO,Coca-Cola Co/The,1,미국S&P500,1.33
-LIN,Linde PLC,1,미국S&P500,1.3
-MELI,MercadoLibre Inc,1,글로벌소비트렌드,1.3
-ROP,Roper Technologies Inc,1,글로벌AI인공지능,1.26
+TWST,Twist Bioscience Corp,1,글로벌바이오,2.29
+SNOW,Snowflake Inc,1,글로벌AI인공지능,2.26
+LHX,L3Harris Technologies Inc,1,글로벌우주테크&방산,2.21
+TDY,Teledyne Technologies Inc,1,글로벌우주테크&방산,2.09
+ACN,Accenture PLC,1,글로벌AI인공지능,2.01
+CCL,Carnival Corp Ltd,1,글로벌소비트렌드,2.0
+GMAB,Genmab A/S,1,글로벌바이오,2.0
+HONA,Honeywell Aerospace Inc,1,글로벌우주테크&방산,1.94
+DIS,Walt Disney Co/The,1,글로벌소비트렌드,1.9
+MOG-A,Moog Inc,1,글로벌우주테크&방산,1.88
+TAK,Takeda Pharmaceutical Co Ltd,1,글로벌바이오,1.87
+NVS,Novartis AG,1,글로벌바이오,1.76
+VTRS,Viatris Inc,1,글로벌바이오,1.72
+ALNY,Alnylam Pharmaceuticals Inc,1,글로벌바이오,1.65
+AXON,Axon Enterprise Inc,1,글로벌우주테크&방산,1.58
+V,Visa Inc,1,미국S&P500,1.57
+NOW,ServiceNow Inc,1,글로벌AI인공지능,1.51
+CMCSA,Comcast Corp,1,글로벌소비트렌드,1.46
+FWONK,Liberty Media Corp,1,글로벌소비트렌드,1.43
+GSK,GSK PLC,1,글로벌바이오,1.35
+KO,Coca-Cola Co/The,1,미국S&P500,1.34
+LIN,Linde PLC,1,미국S&P500,1.31
+MELI,MercadoLibre Inc,1,글로벌소비트렌드,1.31
+ROP,Roper Technologies Inc,1,글로벌AI인공지능,1.28
 ULTA,Ulta Beauty Inc,1,글로벌소비트렌드,1.18
 JPM,JPMorgan Chase & Co,1,미국S&P500,1.16
-NTAP,NetApp Inc,1,글로벌AI인공지능,1.14
-TKO,TKO Group Holdings Inc,1,글로벌소비트렌드,1.1
+NTAP,NetApp Inc,1,글로벌AI인공지능,1.16
+TKO,TKO Group Holdings Inc,1,글로벌소비트렌드,1.12
 TTWO,Take-Two Interactive Software Inc,1,글로벌소비트렌드,1.09
-FTAI,FTAI Aviation Ltd,1,글로벌우주테크&방산,1.06
-CVX,Chevron Corp,1,미국S&P500,1.02
-SBUX,Starbucks Corp,1,미국S&P500,1.01
-FTNT,Fortinet Inc,1,미국S&P500,0.98
-RVMD,Revolution Medicines Inc,1,글로벌바이오,0.96
-MA,Mastercard Inc,1,미국S&P500,0.94
-CW,Curtiss-Wright Corp,1,글로벌우주테크&방산,0.9
+FTAI,FTAI Aviation Ltd,1,글로벌우주테크&방산,1.07
+CVX,Chevron Corp,1,미국S&P500,1.03
+SBUX,Starbucks Corp,1,미국S&P500,1.02
+MA,Mastercard Inc,1,미국S&P500,0.96
+FTNT,Fortinet Inc,1,미국S&P500,0.94
+RVMD,Revolution Medicines Inc,1,글로벌바이오,0.93
+CW,Curtiss-Wright Corp,1,글로벌우주테크&방산,0.91
 ZM,Zoom Communications Inc,1,글로벌소비트렌드,0.89
-WMG,Warner Music Group Corp,1,글로벌소비트렌드,0.83
-MTCH,Match Group Inc,1,글로벌소비트렌드,0.82
+MTCH,Match Group Inc,1,글로벌소비트렌드,0.84
+WMG,Warner Music Group Corp,1,글로벌소비트렌드,0.84
+EBAY,eBay Inc,1,글로벌AI인공지능,0.8
 ABNB,Airbnb Inc,1,글로벌소비트렌드,0.79
-JOYY,JOYY Inc,1,글로벌소비트렌드,0.79
 KTOS,Kratos Defense & Security Solutions Inc,1,글로벌우주테크&방산,0.76
-ALAB,Astera Labs Inc,1,미국나스닥100,0.75
-SNAP,Snap Inc,1,글로벌소비트렌드,0.74
-COST,Costco Wholesale Corp,1,미국S&P500,0.73
-ETSY,Etsy Inc,1,글로벌소비트렌드,0.72
+COST,Costco Wholesale Corp,1,미국S&P500,0.74
+ALAB,Astera Labs Inc,1,미국나스닥100,0.73
+WTRG,Essential Utilities Inc,1,미국S&P500,0.72
 MS,Morgan Stanley,1,미국S&P500,0.71
-WTRG,Essential Utilities Inc,1,미국S&P500,0.71
-NEE,NextEra Energy Inc,1,미국S&P500,0.68
-BSP,Bending Spoons SpA,1,미국나스닥100,0.66
-SPHR,Sphere Entertainment Co,1,글로벌소비트렌드,0.66
+NEE,NextEra Energy Inc,1,미국S&P500,0.69
+SPHR,Sphere Entertainment Co,1,글로벌소비트렌드,0.68
+BSP,Bending Spoons SpA,1,미국나스닥100,0.67
+GRND,Grindr Inc,1,글로벌소비트렌드,0.67
 DUOL,Duolingo Inc,1,글로벌소비트렌드,0.65
-GRND,Grindr Inc,1,글로벌소비트렌드,0.65
+CRM,Salesforce Inc,1,글로벌AI인공지능,0.63
 H,Hyatt Hotels Corp,1,미국S&P500,0.63
-CRM,Salesforce Inc,1,글로벌AI인공지능,0.62
-GH,Guardant Health Inc,1,글로벌바이오,0.61
-EXPE,Expedia Group Inc,1,글로벌소비트렌드,0.6
+GH,Guardant Health Inc,1,글로벌바이오,0.62
+EXPE,Expedia Group Inc,1,글로벌소비트렌드,0.61
 ETN,Eaton Corp PLC,1,미국S&P500,0.55
-LRN,Stride Inc,1,글로벌소비트렌드,0.53
-LULU,Lululemon Athletica Inc,1,글로벌소비트렌드,0.53
 CHWY,Chewy Inc,1,글로벌소비트렌드,0.51
-MSGE,Madison Square Garden Entertainment Corp,1,글로벌소비트렌드,0.51
-HOOD,Robinhood Markets Inc,1,미국S&P500,0.48
 CVNA,Carvana Co,1,글로벌소비트렌드,0.47
+HOOD,Robinhood Markets Inc,1,미국S&P500,0.47
 WFC,Wells Fargo & Co,1,미국S&P500,0.45
 CAT,Caterpillar Inc,1,미국S&P500,0.41
 LUV,Southwest Airlines Co,1,미국S&P500,0.36
-ONON,On Holding AG,1,글로벌소비트렌드,0.34
-BMY,Bristol-Myers Squibb Co,1,글로벌바이오,0.33
-SKYD,Skydance Corp,1,글로벌소비트렌드,0.32
-LOPE,Grand Canyon Education Inc,1,글로벌소비트렌드,0.31
-RUM,RUM Group Inc,1,글로벌소비트렌드,0.29
+ONON,On Holding AG,1,글로벌소비트렌드,0.35
+SKYD,Skydance Corp,1,글로벌소비트렌드,0.33
+BMY,Bristol-Myers Squibb Co,1,글로벌바이오,0.32
 AMAT,Applied Materials Inc,1,미국S&P500,0.28
-ICLR,ICON PLC,1,글로벌바이오,0.09
